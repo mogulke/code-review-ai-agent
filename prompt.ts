@@ -1,4 +1,4 @@
-const SYSTEM_PROMPT = `
+export const SYSTEM_PROMPT = `
 
 
 
